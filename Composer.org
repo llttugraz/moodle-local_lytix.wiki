@@ -1,3 +1,4 @@
+```
 {
   "name": "lltmoodledev/local_lytix",
   "description": "Composer setup to work on the local_lytix and subplugins",
@@ -96,3 +97,4 @@
     }
   ]
 }
+```
