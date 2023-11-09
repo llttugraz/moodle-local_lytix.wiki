@@ -1,0 +1,81 @@
+```
+{
+  "name": "lltmoodledev/local_lytix",
+  "description": "Composer setup to work on the local_lytix and subplugins",
+  "keywords": [
+    "main",
+    "moodle",
+    "lytix",
+    "leanring analytics",
+    "LA",
+    "TU Graz"
+  ],
+  "require": {
+    "moodle/moodle": "4.2.*",
+    "llt-plugindev/composer-moodle-installer": "*"
+  },
+  "license": "GPL-3.0-or-later",
+  "minimum-stability":"dev",
+  "prefer-stable": false,
+  "config": {
+    "gitlab-domains": [
+      "gitlab.tugraz.at"
+    ],
+    "github-domains": [
+      "github.com"
+    ],
+    "allow-plugins": {
+      "llt-plugindev/composer-moodle-installer": true
+    }
+  },
+  "require-dev": {
+    "llt-moodledev/moodle_docker": "dev-master",
+    "llt-moodledev/moodle-phpstorm_config": "dev-main",
+
+    "llttugraz/moodle-local_lytix" : "dev-main",
+
+    "llttugraz/moodle-lytix_logs": "dev-main",
+    "llttugraz/moodle-lytix_helper": "dev-main",
+    "llttugraz/moodle-lytix_config": "dev-main",
+    "llttugraz/moodle-lytix_planner": "dev-main",
+    "llttugraz/moodle-lytix_activity": "dev-main",
+    "llttugraz/moodle-lytix_diary": "dev-main",
+    "llttugraz/moodle-lytix_timeoverview": "dev-main"
+  },
+  "repositories": [
+    {"type": "composer",
+      "url": "https://gitlab.tugraz.at/api/v4/group/72/-/packages/composer/packages.json",
+      "only": ["llt-plugindev/composer-moodle-installer"]
+    },
+
+    {"type":"git","url":"git@gitlab.tugraz.at:llt/moodledev/moodle_docker.git","canonical":false},
+    {"type":"git","url":"git@gitlab.tugraz.at:llt/moodledev/moodle-phpstorm_config.git","canonical": false},
+
+    {"type":"git","url":"git@github.com:llttugraz/moodle-local_lytix.git","canonical":false},
+    {"type":"git","url":"git@github.com:llttugraz/moodle-lytix_logs.git","canonical":false},
+    {"type":"git","url":"git@github.com:llttugraz/moodle-lytix_helper.git","canonical":false},
+    {"type":"git","url":"git@github.com:llttugraz/moodle-lytix_config.git","canonical":false},
+    {"type":"git","url":"git@github.com:llttugraz/moodle-lytix_planner.git","canonical":false},
+    {"type":"git","url":"git@github.com:llttugraz/moodle-lytix_activity.git","canonical":false},
+    {"type":"git","url":"git@github.com:llttugraz/moodle-lytix_diary.git","canonical":false},
+    {"type":"git","url":"git@github.com:llttugraz/moodle-lytix_timeoverview.git","canonical":false},
+    
+    {
+      "type": "package",
+      "package": {
+        "name": "mdjnelson/moodle-mod_customcert",
+        "version": "4.2.2",
+        "dist": {
+          "url": "https://github.com/mdjnelson/moodle-mod_customcert/releases/tag/v4.2.2",
+          "type": "zip"
+        },
+        "source": {
+          "url": "https://github.com/mdjnelson/moodle-mod_customcert.git",
+          "type": "vcs",
+          "reference": "tags/4.2.2"
+        }
+      }
+    }
+  ]
+}
+```
