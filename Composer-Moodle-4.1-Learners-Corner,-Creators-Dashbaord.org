@@ -12,7 +12,6 @@
   ],
   "require": {
     "moodle/moodle": "4.1.*",
-    "llt-moodledev/moodle_docker": "dev-master",
     "llt-plugindev/moodle-tool_configurator": "1.*",
     "llt-plugindev/composer-moodle-installer": "1.*",
     "llt-plugindev/moodle-local_imooxstatus": "1.*",
