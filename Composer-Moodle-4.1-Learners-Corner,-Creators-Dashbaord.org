@@ -12,11 +12,11 @@
   ],
   "require": {
     "moodle/moodle": "4.1.*",
-    "llt-plugindev/moodle-tool_configurator": "1.*",
-    "llt-plugindev/composer-moodle-installer": "1.*",
-    "llt-plugindev/moodle-local_imooxstatus": "1.*",
-    "llt-plugindev/moodle-local_coursecompletion": "1.*",
-    "llt-plugindev/moodle-local_customcertoverview": "1.*"
+    "llt-plugindev/moodle-tool_configurator": "*",
+    "llt-plugindev/composer-moodle-installer": "*",
+    "llt-plugindev/moodle-local_imooxstatus": "*",
+    "llt-plugindev/moodle-local_coursecompletion": "*",
+    "llt-plugindev/moodle-local_customcertoverview": "*"
   },
   "license": "GPL-3.0-or-later",
   "minimum-stability":"dev",
@@ -39,13 +39,12 @@
     "llttugraz/moodle-local_lytix" : "dev-main",
 
     "llttugraz/moodle-lytix_logs": "dev-main",
-    "llttugraz/moodle-lytix_helper": "dev-main",
+    "llttugraz/moodle-lytix_helper": "dev-moodle-4.1",
     "llttugraz/moodle-lytix_config": "dev-main",
     "llttugraz/moodle-lytix_planner": "dev-main",
     "llttugraz/moodle-lytix_activity": "dev-main",
     "llttugraz/moodle-lytix_diary": "dev-main",
     "llttugraz/moodle-lytix_timeoverview": "dev-main",
-    "llttugraz/moodle-lytix_grademonitor": "dev-main",
 
     "llt-plugindev-lytix/moodle-lytix_actions": "dev-main",
     "llt-plugindev-lytix/moodle-lytix_completions": "dev-main",
@@ -71,7 +70,6 @@
     {"type":"git","url":"git@github.com:llttugraz/moodle-lytix_activity.git","canonical":false},
     {"type":"git","url":"git@github.com:llttugraz/moodle-lytix_diary.git","canonical":false},
     {"type":"git","url":"git@github.com:llttugraz/moodle-lytix_timeoverview.git","canonical":false},
-    {"type":"git","url":"git@github.com:llttugraz/moodle-lytix_grademonitor.git","canonical":false},
 
     {"type":"git","url":"git@gitlab.tugraz.at:llt/moodledev/plugindev/lytix/lytix_actions.git","canonical":false},
     {"type":"git","url":"git@gitlab.tugraz.at:llt/moodledev/plugindev/lytix/lytix_completions.git","canonical":false},
@@ -84,7 +82,7 @@
         "name": "mdjnelson/moodle-mod_customcert",
         "version": "4.1.1",
         "dist": {
-          "url": "https://github.com/mdjnelson/moodle-mod_customcert/archive/refs/tags/v4.1.1.zip",
+          "url": "https://github.com/mdjnelson/moodle-mod_customcert/releases/tag/v4.1.1",
           "type": "zip"
         },
         "source": {
